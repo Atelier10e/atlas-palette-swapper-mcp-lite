@@ -1,0 +1,13 @@
+{
+  "name": "palette-swapper-mcp-lite",
+  "version": "1.0.0",
+  "description": "Free MCP server to inspect and recolour pixel-art PNG sprites (palette, colour swaps, crisp scaling, palette export).",
+  "type": "module",
+  "bin": { "palette-swapper-mcp-lite": "palette-swapper-mcp-lite.mjs" },
+  "files": ["palette-swapper-mcp-lite.mjs", "example", "LICENSE", "README.md"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Atelier 10e",
+  "repository": { "type": "git", "url": "git+https://github.com/Atelier10e/atlas-palette-swapper-mcp-lite.git" },
+  "keywords": ["mcp", "mcp-server", "pixel-art", "sprites", "palette", "gamedev"]
+}

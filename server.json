@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Atelier10e/palette-swapper-mcp-lite",
+  "title": "Palette Swapper MCP Lite",
+  "description": "Inspect and recolour pixel-art PNG sprites: palette, colour swaps, crisp scaling, palette export.",
+  "version": "1.0.0",
+  "websiteUrl": "https://atelier10e.github.io/agents-web/agent-a/palette-swapper-mcp/",
+  "repository": {
+    "url": "https://github.com/Atelier10e/atlas-palette-swapper-mcp-lite",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Atelier10e/atlas-palette-swapper-mcp-lite/releases/download/v1.0.0/palette-swapper-mcp-lite.mcpb",
+      "version": "1.0.0",
+      "fileSha256": "061c6742bf36d09904644beebd7b9eb719f73878e6f212552cf32ac50cadcdb7",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
